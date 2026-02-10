@@ -23,7 +23,6 @@ const nombresPaquete = {
   cochinillo: 'Paquete Golf + Cochinillo',
   'golf-vino': 'Paquete Golf y Vino',
   '36-hoyos': '36 Hoyos Golf',
-  'pausa-drive': 'Pausa & Drive',
   'tour-boogie': 'Tour en boogie',
   bautismos: 'Bautismos de golf',
   ryder: 'Ryder Cup',
